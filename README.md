@@ -15,7 +15,7 @@
 
 1. Open **<https://octokampo.com/en/trial>**.
 2. Pick your Eight-Constitution type, or take the 10-second quick estimate.
-3. You get an instant trial prompt with a **24-hour API key** to paste into your AI assistant.
+3. You get an instant trial prompt with a **trial key valid for 36 hours or 20 tool calls** to paste into your AI assistant.
 
 Already have an OctoKampo account? Connect it to your AI assistant at **<https://octokampo.com/en/ai-connect>** to reuse your saved constitution type, excluded ingredients, and 56-day verification record.
 
@@ -33,7 +33,7 @@ Every result comes back with a link to the matching detail page on octokampo.com
 
 ## Setup
 
-A bearer token is required for tool calls: use the 24-hour trial key from <https://octokampo.com/en/trial> or the token issued for your account at <https://octokampo.com/en/ai-connect>.
+A bearer token is required for tool calls: use the free trial key (valid 36 hours or 20 calls) from <https://octokampo.com/en/trial> or the token issued for your account at <https://octokampo.com/en/ai-connect>.
 
 ### Claude Code
 
@@ -42,7 +42,7 @@ claude mcp add --transport http octo-kampo https://octokampo.com/api/mcp \
   --header "Authorization: Bearer YOUR_TOKEN"
 ```
 
-### Claude Desktop, Cursor, and other `mcp.json` clients
+### Cursor, VS Code, Windsurf, Zed and other `mcp.json` clients
 
 ```json
 {
